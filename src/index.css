@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-bebas {
+    font-family: 'Bebas Neue', sans-serif;
+  }
+  .font-sans {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+  }
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030303;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #222;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #eab308; /* yellow-500 */
+}
+
+/* Custom glow effects */
+.glow-yellow {
+  text-shadow: 0 0 20px rgba(234, 179, 8, 0.4);
+}
+
+.box-glow-yellow {
+  box-shadow: 0 0 30px rgba(234, 179, 8, 0.15);
+}
+
+.box-glow-yellow-hover:hover {
+  box-shadow: 0 0 40px rgba(234, 179, 8, 0.3);
+}
